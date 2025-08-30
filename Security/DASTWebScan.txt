@@ -1,0 +1,60 @@
+IPSafe Processes:
+================
+SAST
+CVC/DCT
+DAST
+SBOM
+=================
+
+WebInspect is a web application security testing tool developed by Micro Focus (formerly HP).
+
+It is mainly used to:
+
+1. Identify security vulnerabilities in web applications and services.
+
+2. Perform dynamic application security testing (DAST) by simulating real-world attacks.
+
+3. Scan for common vulnerabilities such as SQL injection, cross-site scripting (XSS), cross-site request forgery (CSRF), insecure configurations, and authentication issues.
+
+4. Help organizations comply with security standards like OWASP Top 10, PCI DSS, HIPAA, etc.
+
+5. In short, WebInspect acts like a "hacker" but in a controlled way, scanning applications to expose weaknesses before attackers can exploit them.
+
+frontend:
+1. Cross frame Scripting
+2. Cookie security- cookie not sent over SSL
+3. HTML5: Overly permissive message posting policy
+4. Insecure deployment: path normalization conflict
+5. Web server misconfiguration: Server error message (4717)'
+6. Web server misconfiguration: Server error message (10932)
+7. Cookie Security- HTTPOnly not set(10543)
+8. Cache Management: Insecure Policy(11306)
+9. Webserver Misconfiguration: Insecure content type setting(11308)
+10. HTML5: Minsconfigured Content Security Policy(11366)
+11. Cookie Security: Missing samesite attribute(11368)
+12. Cache Management: Web Cache poisoning(11671)
+13. Path Manipulation: Special Characters(11699)
+14. System Information leak: Internal IP(3508)
+Informational:
+1. Hidden Field(4727)
+2. Web server misconfiguration: OPTIONS HTTP Method(10282)
+3. Webserver misconfiguration:Weak Authentication (10629)
+4. HTML5 : Missing content Security policy(11606)
+
+Best Practices:
+1. Compliance Failure: Missing Privacy Policy(5546)
+2. Weak Cryptographic Hash(10344,10346)
+
+
+Backend:
+
+1. Privacy Violation: HTTP GET(10965)
+2. Insecure Deployment: OpenSSL(11369)
+3. HTML5: Cross Site Scripting protection(11517)
+4. Web server misconfiguration: Server error message (4717)
+5. Web server misconfiguration: Insecure Content-Type Setting (11308)
+6. Insecure Transposrt: HSTS not Set (11365)''
+Informational:
+1. Cache Mangement Headers(10302)
+2. Web Server Misconfiguration:Weak Authentication (10629)
+3. Information Discovery :JWT Header Claims(11645)
