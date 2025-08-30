@@ -1,0 +1,31 @@
+SAST:Static Application Security Testing.
+It is a white-box testing method used to find security vulnerabilities in the source code, bytecode, or binaries of an application without running it.
+
+Tools
+SonarLint → Real-time feedback in IDE.
+
+PMD → Enforce Java coding standards in IDE/CI.
+
+SonarQube → Centralized reporting + team-wide governance.
+
+Category:
+1. Poor Error Handling
+2. System Information Leak: Internal
+3. Poor Style: Value Never Read
+4. Dead Code: Unused Field
+5. Dead Code: Unused Method
+6. Build Misconfiguration: External Maven Dependency Repository
+7. Redundant Null Check
+8. Password Management: Password in confoguration file
+9. Cross-Session Contamination
+10. Password management: Password in comment
+11. Code Correctness: Class does not implement Equivalence method
+12. Credential Management: Hardcoded API Credentials
+13. Cross-Site Request Forgery
+14. Poor Error Handling : Overly Broad Throws
+15. Command Injection
+16. Dead Code: Expression is always true/false
+17. Dynamic Code evaluation: Unsafe Deserialization
+18. Denial of service
+19. Code Correctness: Comparison of Boxed Primitive types
+20. Privacy Violation
